@@ -25,4 +25,12 @@ import lombok.Setter;
 @Setter
 public class UrlData {
 
-// A URL longa que o usuário quer encurtar (ex: um
+    // A URL longa que o usuário quer encurtar (ex: um link gigante do Google Drive)
+    private String originalUrl;
+
+    // O tempo de expiração em formato Unix Timestamp (segundos desde 1970).
+    // Usamos o tipo primitivo 'long' (64 bits) porque valores de data/hora
+    // costumam ser números gigantescos que ultrapassam o limite do 'int' padrão.
+    private long expirationTime;
+
+}
